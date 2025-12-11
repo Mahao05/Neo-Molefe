@@ -31,7 +31,8 @@ I’m a front-end software developer who crafts polished, accessible, and perfor
 - Data-informed decisions: measuring performance and iterating based on user metrics
 
 ### Let’s connect
-- LinkedIn: (add your LinkedIn URL)
+- LinkedIn: https://www.linkedin.com/in/neo-molefe-5a6a9198
+
 - GitHub: (add your GitHub URL)
 - Email: prudencemolefe93@gmail.com
 
