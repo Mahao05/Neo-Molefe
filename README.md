@@ -32,8 +32,7 @@ I’m a front-end software developer who crafts polished, accessible, and perfor
 
 ### Let’s connect
 - LinkedIn: https://www.linkedin.com/in/neo-molefe-5a6a9198
-
-- GitHub: (add your GitHub URL)
+- GitHub: https://github.com/Mahao05
 - Email: prudencemolefe93@gmail.com
 
 Interested in collaborating or hiring me for frontend work? Send a message — I’d love to hear about your project.
